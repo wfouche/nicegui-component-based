@@ -9,3 +9,6 @@ python.uv_venv_auto = "create|source"
 # Tells mise to ensure uv is ready before managing python environments
 uv = {}
 
+[tasks.run-demo]
+dir = "app"
+run = "uv run main.py"
